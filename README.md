@@ -54,12 +54,7 @@ metadata filter combined with a similarity query).
 The retriever's interface (`ExoplanetRetriever.retrieve(query, top_k)`) is
 decoupled from the vectorizer choice. TF-IDF is used here because it needs
 no downloaded model and no GPU, so it always works offline. If you want
-denser semantic understanding, drop in Sentence-BERT + FAISS exactly like
-your semantic-search-engine project: replace `TfidfVectorizer` +
-`cosine_similarity` in `retriever.py` with a `SentenceTransformer.encode()`
-call and a FAISS `IndexFlatIP`, and leave everything else (query parsing,
-filtering, answer synthesis) untouched.
-
+denser semantic understanding, drop in Sentence-BERT + FAISS.
 ### Swapping in a real LLM for generation
 
 `rag_pipeline.py`'s `_synthesize_answer` currently builds the answer directly

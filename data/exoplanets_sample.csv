@@ -1,0 +1,84 @@
+pl_name,hostname,disc_year,discoverymethod,disc_facility,pl_rade,pl_bmasse,pl_orbper,st_spectype,st_teff,sy_dist
+Kepler-186f,Kepler-186,2014,Transit,Kepler,1.17,1.71,129.9,M,3788,178.5
+Kepler-452b,Kepler-452,2015,Transit,Kepler,1.63,5.0,384.8,G,5757,552.1
+Kepler-22b,Kepler-22,2011,Transit,Kepler,2.1,9.1,289.9,G,5518,190.0
+Kepler-62f,Kepler-62,2013,Transit,Kepler,1.41,2.8,267.3,K,4925,368.0
+Kepler-62e,Kepler-62,2013,Transit,Kepler,1.61,4.5,122.4,K,4925,368.0
+Kepler-442b,Kepler-442,2015,Transit,Kepler,1.34,2.3,112.3,K,4402,370.0
+Kepler-438b,Kepler-438,2015,Transit,Kepler,1.12,1.4,35.2,M,3748,472.9
+Kepler-1649c,Kepler-1649,2020,Transit,Kepler,1.06,1.2,19.5,M,3240,301.4
+Kepler-296e,Kepler-296,2014,Transit,Kepler,1.53,3.3,34.1,M,3740,737.0
+Kepler-283c,Kepler-283,2014,Transit,Kepler,1.82,6.6,92.7,K,4351,1743.0
+Kepler-1544b,Kepler-1544,2016,Transit,Kepler,1.51,3.2,168.8,K,4970,821.0
+Kepler-1229b,Kepler-1229,2016,Transit,Kepler,1.4,2.85,86.8,M,3512,769.0
+Kepler-1652b,Kepler-1652,2017,Transit,Kepler,1.6,4.3,38.1,M,3440,404.0
+Kepler-1410b,Kepler-1410,2016,Transit,Kepler,1.4,2.85,60.9,G,5766,1078.0
+Kepler-186c,Kepler-186,2014,Transit,Kepler,1.25,2.0,7.3,M,3788,178.5
+TRAPPIST-1e,TRAPPIST-1,2017,Transit,TRAPPIST,0.92,0.69,6.1,M,2566,12.4
+TRAPPIST-1f,TRAPPIST-1,2017,Transit,TRAPPIST,1.05,0.93,9.2,M,2566,12.4
+TRAPPIST-1g,TRAPPIST-1,2017,Transit,TRAPPIST,1.13,1.15,12.35,M,2566,12.4
+TRAPPIST-1d,TRAPPIST-1,2017,Transit,TRAPPIST,0.79,0.39,4.05,M,2566,12.4
+TRAPPIST-1b,TRAPPIST-1,2016,Transit,TRAPPIST,1.12,1.02,1.51,M,2566,12.4
+TRAPPIST-1c,TRAPPIST-1,2016,Transit,TRAPPIST,1.1,1.16,2.42,M,2566,12.4
+TRAPPIST-1h,TRAPPIST-1,2017,Transit,TRAPPIST,0.76,0.33,18.77,M,2566,12.4
+Proxima Cen b,Proxima Cen,2016,Radial Velocity,La Silla Observatory,1.07,1.07,11.19,M,3050,1.3
+Proxima Cen c,Proxima Cen,2019,Radial Velocity,La Silla Observatory,1.5,7.0,1928.0,M,3050,1.3
+TOI-700 d,TOI-700,2020,Transit,Transiting Exoplanet Survey Satellite (TESS),1.19,1.72,37.4,M,3480,101.4
+TOI-700 e,TOI-700,2023,Transit,Transiting Exoplanet Survey Satellite (TESS),0.95,0.79,27.8,M,3480,101.4
+TOI-715 b,TOI-715,2024,Transit,Transiting Exoplanet Survey Satellite (TESS),1.55,3.02,19.3,M,3450,137.2
+LHS 1140 b,LHS 1140,2017,Radial Velocity,Antoine de Saint-Exupery Airport,1.73,6.98,24.7,M,3216,49.4
+LHS 1140 c,LHS 1140,2019,Radial Velocity,Antoine de Saint-Exupery Airport,1.27,1.91,3.77,M,3216,49.4
+GJ 1214 b,GJ 1214,2009,Transit,MEarth Project,2.74,6.26,1.58,M,3252,47.5
+GJ 667 C c,GJ 667 C,2011,Radial Velocity,La Silla Observatory,1.54,3.8,28.1,M,3600,23.6
+GJ 357 d,GJ 357,2019,Radial Velocity,Transiting Exoplanet Survey Satellite (TESS),1.84,6.1,55.7,M,3505,9.4
+GJ 273 b,GJ 273,2017,Radial Velocity,High Accuracy Radial velocity Planet Searcher,1.45,2.89,18.65,M,3382,12.2
+K2-18 b,K2-18,2015,Transit,K2,2.61,8.63,32.9,M,3457,38.0
+K2-3 d,K2-3,2015,Transit,K2,1.5,3.1,44.6,M,3896,44.0
+K2-72 e,K2-72,2016,Transit,K2,1.29,2.21,24.2,M,3496,66.0
+55 Cancri e,55 Cancri A,2004,Radial Velocity,Lick Observatory,1.88,8.08,0.74,G,5196,12.6
+HD 40307 g,HD 40307,2012,Radial Velocity,La Silla Observatory,2.39,7.1,197.8,K,4956,42.0
+HD 219134 b,HD 219134,2015,Radial Velocity,W. M. Keck Observatory,1.6,4.74,3.09,K,4699,6.5
+HD 219134 c,HD 219134,2015,Radial Velocity,W. M. Keck Observatory,1.5,4.0,6.76,K,4699,6.5
+HD 85512 b,HD 85512,2011,Radial Velocity,La Silla Observatory,1.4,3.6,58.4,K,4715,11.3
+Wolf 1061 c,Wolf 1061,2015,Radial Velocity,La Silla Observatory,1.6,3.4,17.9,M,3342,4.3
+Ross 128 b,Ross 128,2017,Radial Velocity,La Silla Observatory,1.1,1.35,9.9,M,3192,3.4
+Teegarden's Star b,Teegarden's Star,2019,Radial Velocity,Calar Alto Observatory,1.02,1.05,4.91,M,2904,3.8
+Teegarden's Star c,Teegarden's Star,2019,Radial Velocity,Calar Alto Observatory,1.04,1.11,11.4,M,2904,3.8
+YZ Ceti b,YZ Ceti,2017,Radial Velocity,W. M. Keck Observatory,0.92,0.75,2.02,M,3056,3.7
+GJ 486 b,GJ 486,2021,Radial Velocity,Calar Alto Observatory,1.34,2.82,1.47,M,3340,8.1
+GJ 1002 b,GJ 1002,2022,Radial Velocity,La Silla Observatory,1.08,1.08,10.35,M,3024,4.8
+GJ 1002 c,GJ 1002,2022,Radial Velocity,La Silla Observatory,1.36,1.36,20.2,M,3024,4.8
+Kepler-16b,Kepler-16,2011,Transit,Kepler,8.45,105.9,228.8,K,4450,68.9
+Kepler-11b,Kepler-11,2010,Transit,Kepler,1.8,1.9,10.3,G,5680,660.9
+Kepler-11f,Kepler-11,2010,Transit,Kepler,2.61,2.0,46.7,G,5680,660.9
+Kepler-90i,Kepler-90,2017,Transit,Kepler,1.32,1.0,14.4,G,6080,830.6
+Kepler-90h,Kepler-90,2013,Transit,Kepler,11.3,203.0,331.6,G,6080,830.6
+HD 209458 b,HD 209458,1999,Transit,Multiple Observatories,15.6,220.0,3.52,G,6091,48.4
+51 Pegasi b,51 Pegasi,1995,Radial Velocity,Haute-Provence Observatory,15.6,146.0,4.23,G,5793,15.6
+HD 189733 b,HD 189733,2005,Transit,Haute-Provence Observatory,12.4,362.0,2.22,K,5040,19.5
+WASP-12b,WASP-12,2008,Transit,SuperWASP,20.4,465.0,1.09,G,6300,427.0
+WASP-121b,WASP-121,2015,Transit,SuperWASP,20.1,378.0,1.27,F,6460,270.0
+WASP-39b,WASP-39,2011,Transit,SuperWASP,14.3,146.0,4.06,G,5400,215.0
+HAT-P-7b,HAT-P-7,2008,Transit,HATNet,16.9,540.0,2.2,F,6350,1044.0
+HAT-P-11b,HAT-P-11,2009,Transit,HATNet,4.36,25.8,4.89,K,4780,37.7
+CoRoT-7b,CoRoT-7,2009,Transit,CoRoT,1.58,4.8,0.85,G,5259,154.0
+GJ 3470 b,GJ 3470,2012,Radial Velocity,Okayama Astrophysical Observatory,4.57,12.6,3.34,M,3600,29.4
+Beta Pictoris b,Beta Pictoris,2008,Imaging,Very Large Telescope,141.7,3532.0,8148.0,A,8052,19.75
+HR 8799 e,HR 8799,2010,Imaging,W. M. Keck Observatory,124.4,3178.0,17765.0,F,7430,41.3
+HR 8799 b,HR 8799,2008,Imaging,W. M. Keck Observatory,127.0,1590.0,164000.0,F,7430,41.3
+Fomalhaut b,Fomalhaut,2008,Imaging,Hubble Space Telescope,145.0,3178.0,613000.0,A,8590,7.7
+PSR B1257+12 b,PSR B1257+12,1994,Pulsar Timing,Arecibo Observatory,0.36,0.02,25.3,,,600.0
+PSR B1257+12 c,PSR B1257+12,1992,Pulsar Timing,Arecibo Observatory,0.34,4.3,66.5,,,600.0
+OGLE-2005-BLG-390L b,OGLE-2005-BLG-390L,2006,Microlensing,Optical Gravitational Lensing Experiment,10.7,15.0,3500.0,M,3500,6500.0
+Kepler-37b,Kepler-37,2013,Transit,Kepler,0.3,0.02,13.4,G,5417,209.0
+Kepler-20e,Kepler-20,2011,Transit,Kepler,0.87,0.39,6.1,G,5495,289.0
+Kepler-42d,Kepler-42,2011,Transit,Kepler,0.57,0.02,1.86,M,3068,38.6
+TOI-1266 c,TOI-1266,2020,Transit,Transiting Exoplanet Survey Satellite (TESS),1.56,3.0,10.9,M,3573,109.6
+TOI-270 d,TOI-270,2019,Transit,Transiting Exoplanet Survey Satellite (TESS),2.13,4.78,11.4,M,3506,22.5
+TOI-849 b,TOI-849,2020,Transit,Transiting Exoplanet Survey Satellite (TESS),3.45,39.1,0.77,G,5379,241.0
+K2-141 b,K2-141,2018,Transit,K2,1.51,5.08,0.28,K,4599,60.6
+Kepler-1638b,Kepler-1638,2016,Transit,Kepler,1.7,4.9,259.3,G,5850,2900.0
+Kepler-452c,Kepler-452,2015,Transit,Kepler,1.5,3.6,190.0,G,5757,552.1
+LP 890-9 c,LP 890-9,2022,Transit,Transiting Exoplanet Survey Satellite (TESS),1.37,2.5,8.46,M,2871,32.6
+GJ 3512 b,GJ 3512,2019,Radial Velocity,Calar Alto Observatory,,146.0,203.6,M,3441,9.6
+Kepler-1658b,Kepler-1658,2019,Transit,Kepler,11.5,1600.0,3.85,F,6216,590.0

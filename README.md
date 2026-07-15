@@ -32,7 +32,7 @@ src/rag_pipeline.py          ties it together, synthesizes a grounded answer
 app.py                       CLI: interactive REPL or one-shot query
 ```
 
-### Why filter *and* embed?
+### Why filter and embed?
 
 Pure semantic search is the wrong tool for "discovered in 2014", a TF-IDF or
 embedding model has no reliable notion of numeric equality or ranges, and
@@ -55,6 +55,7 @@ The retriever's interface (`ExoplanetRetriever.retrieve(query, top_k)`) is
 decoupled from the vectorizer choice. TF-IDF is used here because it needs
 no downloaded model and no GPU, so it always works offline. If you want
 denser semantic understanding, drop in Sentence-BERT + FAISS.
+
 ### Swapping in a real LLM for generation
 
 `rag_pipeline.py`'s `_synthesize_answer` currently builds the answer directly
@@ -76,8 +77,7 @@ https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name,hostname
 
 The bundled `data/exoplanets_sample.csv` (83 planets) is a curated set of
 real, published exoplanets, used so the demo runs immediately without a
-network dependency, following the same graceful-degradation pattern as your
-other projects.
+network dependency.
 
 ## Usage
 

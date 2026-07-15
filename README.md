@@ -1,4 +1,4 @@
-# NASA Exoplanet Explorer — Structured-Data RAG
+# NASA Exoplanet Explorer - Structured-Data RAG
 
 A retrieval-augmented question-answering system over exoplanet data from
 the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/).
@@ -34,7 +34,7 @@ app.py                       CLI: interactive REPL or one-shot query
 
 ### Why filter *and* embed?
 
-Pure semantic search is the wrong tool for "discovered in 2014" — a TF-IDF or
+Pure semantic search is the wrong tool for "discovered in 2014", a TF-IDF or
 embedding model has no reliable notion of numeric equality or ranges, and
 will happily rank 2013 or 2015 planets similarly to 2014 ones. So the
 pipeline parses out anything that's really a database-style constraint
@@ -66,7 +66,7 @@ filtering, answer synthesis) untouched.
 from retrieved rows (deterministic, zero hallucination risk, free). To use
 an LLM for more natural prose, pass the same `results` list as context in a
 prompt to any model API (Claude, Gemini Flash, etc.) and ask it to summarize
-only from the given facts — the retrieval layer doesn't need to change.
+only from the given facts, the retrieval layer doesn't need to change.
 
 ## Data note
 
@@ -80,7 +80,7 @@ https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name,hostname
 ```
 
 The bundled `data/exoplanets_sample.csv` (83 planets) is a curated set of
-real, published exoplanets — used so the demo runs immediately without a
+real, published exoplanets, used so the demo runs immediately without a
 network dependency, following the same graceful-degradation pattern as your
 other projects.
 
@@ -102,7 +102,7 @@ python src/fetch_data.py
 ## Extending this
 
 - Add more structured filters (mass range, orbital period, distance from
-  Earth) — same pattern as `radius_range` in `query_parser.py`.
+  Earth), same pattern as `radius_range` in `query_parser.py`.
 - Add an evaluation harness (Precision@K against a hand-labeled query set),
   matching the eval approach in your semantic search engine project.
 - Swap TF-IDF for BGE-M3 or Sentence-BERT embeddings + FAISS for denser

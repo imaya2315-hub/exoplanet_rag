@@ -98,8 +98,7 @@ python src/fetch_data.py
 
 - Add more structured filters (mass range, orbital period, distance from
   Earth), same pattern as `radius_range` in `query_parser.py`.
-- Add an evaluation harness (Precision@K against a hand-labeled query set),
-  matching the eval approach in your semantic search engine project.
+- Add an evaluation harness (Precision@K against a hand-labeled query set).
 - Swap TF-IDF for BGE-M3 or Sentence-BERT embeddings + FAISS for denser
   semantic matching on more subjective queries ("potentially habitable",
   "similar to our solar system").
